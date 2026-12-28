@@ -1,40 +1,37 @@
 # AradShop
 
-A beginner-friendly starter project for a small online shop, with a web app (React + Vite) and a mobile app (Expo + React Native).
+Monorepo starter for a cross-platform online store, containing a web storefront (React + Vite) and a mobile client (Expo + React Native).
 
-## What's included
-- Product listing and search
-- Product detail view (web)
-- Add/remove items and quantity controls in a shopping cart
-- Responsive web layout
-- Basic mobile product list and cart counter
-- Sample products stored locally (no backend or payments yet)
+## Structure
 
-## Requirements
-- Node.js 20 or newer
-- npm
-- For mobile: Expo Go on a phone, or an Android/iOS simulator
+- `apps/web` — Web storefront (`index.html`, `package.json`, `src/App.jsx`, `src/main.jsx`, `src/style.css`)
+- `apps/mobile` — Mobile app (`App.js`, `app.json`, `package.json`)
+- `LICENSE` — Project license
 
-## Run the website
+## Getting Started
+
+Install dependencies and run each app separately:
+
+### Web (`apps/web`)
 ```bash
 cd apps/web
 npm install
 npm run dev
 ```
-Open the local URL printed by Vite.
 
-## Run the mobile app
+### Mobile (`apps/mobile`)
 ```bash
 cd apps/mobile
 npm install
 npx expo start
 ```
-Scan the QR code with Expo Go, or use a simulator.
 
-## Next steps
-1. Replace the sample products and branding.
-2. Add a real backend and database before storing real customer data.
-3. Add authentication and secure checkout only when ready.
-4. Add tests, accessibility improvements, and deployment configuration.
+## Roadmap
 
-This starter does not process payments and does not store customer information.
+- [ ] Connect product catalog and cart state
+- [ ] Add checkout flow and order summary
+- [ ] Add screenshots and deployment instructions
+
+## License
+
+See [LICENSE](LICENSE).
